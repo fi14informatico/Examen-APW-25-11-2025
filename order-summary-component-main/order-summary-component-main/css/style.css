@@ -1,0 +1,45 @@
+:root {
+   
+--Blue-100: hsl(225, 100%, 94%);
+--Blue-700: hwb(245 16% 12%);
+--Blue-50: hsl(225, 100%, 98%);
+--Gray-600: hsl(224, 23%, 55%);
+--Blue-950: hsl(223, 47%, 23%);
+}
+
+.fondo {
+    text-align: center;
+}
+
+.titulo {
+text-align: center;
+}
+
+.boton {
+    background-color: var(--Blue-700);
+    border-radius: 1rem;
+    width: 40%;
+    height: 3rem;
+    font-size: medium;
+    font-weight: 900;
+    color: var(--Blue-50)
+
+}
+
+.texto {
+    text-align: center;
+    color: var(--Gray-600);
+    font-size: larger;
+}
+.final{
+    color: var(--Gray-600)
+}
+
+.change {
+    color: var(--Blue-700);
+    font-weight: 600;
+}
+
+.musica {
+    display: flex;
+}
